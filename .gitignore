@@ -1,0 +1,62 @@
+# IDEs / editors / tooling
+/.idea/
+/.vscode/
+/.zoonot used/
+/.nova/
+/.fleet/
+/.zed/
+
+# Dependencies
+/node_modules/
+/vendor/
+
+# Build / public assets
+/public/build/
+/public/hot/
+/public/storage/
+/bootstrap/ssr/
+
+# Laravel storage
+storage/*.key
+/storage/logs/
+/storage/uploads/
+/storage/framework/
+/storage/pail/
+/storage/installed
+
+# Environment files
+.env
+.env.backup
+.env.production
+
+# PHP tooling / test caches
+/.phpunit.cache
+.phpunit.result.cache
+.phpactor.json
+auth.json
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# Project-specific / misc
+*.py
+.DS_Store
+public/hot
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+.playwright-mcp/*
+
+# ETC
+/resources/data/*.json
+*.py
